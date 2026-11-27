@@ -1,0 +1,31 @@
+{
+  "generated_utc": "2026-11-26T11:44:03.743738+00:00",
+  "period": [
+    2010,
+    2026
+  ],
+  "gbif_records_downloaded_before_spatial_filter": 30796,
+  "gbif_records_inside_catalonia": 7695,
+  "fire_records": 7545,
+  "taxa_requested": [
+    "Ailanthus altissima",
+    "Cortaderia selloana",
+    "Robinia pseudoacacia",
+    "Baccharis halimifolia",
+    "Opuntia",
+    "Carpobrotus"
+  ],
+  "sources": {
+    "GBIF": "https://www.gbif.org/",
+    "EXOCAT": "https://exocatdb.creaf.cat/base_dades/",
+    "fires": "https://analisi.transparenciacatalunya.cat/d/bks7-dkfd",
+    "comarca_boundaries": "https://analisi.transparenciacatalunya.cat/d/aasi-gwnd"
+  },
+  "limitations": [
+    "GBIF occurrence records are observations, not abundance or population census data.",
+    "Observation effort varies by place, year, observer and dataset.",
+    "Genus-level queries (Opuntia, Carpobrotus) must not be interpreted as a single species.",
+    "A point falling in a comarca polygon does not establish population size.",
+    "The fire dataset covers 2011-2024; do not silently extrapolate it as observed data."
+  ]
+}
